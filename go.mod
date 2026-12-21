@@ -3,11 +3,11 @@ module go-sync-status-client
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/gen2brain/beeep v0.12.0
 	github.com/getlantern/systray v1.2.2
 	github.com/samber/do/v2 v2.1.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
